@@ -1,0 +1,21 @@
+body{
+background-color: #ffe066;
+color:black;
+}
+.pimg1, .pimg2, .pimg3{
+    position: relative;
+    opacity: 0.70;
+    background-repeat: no-repeat;
+}
+.section{
+    text-align: center;
+    padding: 50px 80px;
+}
+.section-light{
+    background-color: aliceblue;
+    color: black;
+}
+.section-dark{
+    background-color: black;
+    color: palegoldenrod;
+}
